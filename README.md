@@ -1,2 +1,7 @@
-# kora-cloud-certification
-syllabus, policies and leaner suuport for Kora Learning's 6-week Claude Practitioner certification course.
+# Kora Cloud Practitioner Certification
+
+Course materials for Kora Learning's 6-week online Cloud Practitioner programme.
+
+- **Syllabus and exam weighting:** [syllabus.md](syllabus.md)
+- **Questions:** use the Discussions tab
+- **Policies:** see the Wiki
