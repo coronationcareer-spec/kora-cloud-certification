@@ -12,6 +12,7 @@
 | 3 | Networking and content delivery | 25% |
 | 4 | Identity, security and compliance | 25% |
 | 5 | Monitoring and cost managements | 15% |
+| | **Total** | **100%** |
 
 ## Exam
 - 65 multiple-choice questions in 90 minutes
