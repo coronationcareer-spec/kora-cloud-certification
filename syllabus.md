@@ -9,9 +9,10 @@
 | --- | --- | --- |
 | 1 | Cloud concepts and pricing models | 20% |
 | 2 | Compute and storage services | 25% |
-| 3 | Networking and content delivery | 25% |
+| 3 | Networking and content delivery | 15% |
 | 4 | Identity, security and compliance | 25% |
 | 5 | Monitoring and cost managements | 15% |
+| | **Total** | **100%** |
 
 ## Exam
 - 65 multiple-choice questions in 90 minutes
